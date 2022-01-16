@@ -33,6 +33,15 @@ How to upload image in Markdown
 
 [Content Writing Course](https://ect.co.in/content-writing-courses/)
 
+## How to Create a Table
+
+S.No. | Name | BG | Grade
+---|---|---|---
+1 | Chinju | A | 8
+2 | Prachi | B |8
+3 | Abhijit | O | 8
+4 | Salma | M | 8
+
 
 
 
