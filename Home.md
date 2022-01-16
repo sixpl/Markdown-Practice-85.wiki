@@ -21,5 +21,12 @@ Unordered List
 
 How to upload image in Markdown
 
+![Einstein face sketch ](https://github.com/sixpl/Markdown-Practice-85/blob/main/14%20Mar.jpeg)
+
+![Alt Text](Image URL)
+
+![Laptop Keyboard](https://alrigh.com/wp-content/uploads/2020/08/Shift-8-For-Asterisk-1024x346.webp)
+
+
 
 
