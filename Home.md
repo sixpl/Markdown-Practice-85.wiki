@@ -1,6 +1,8 @@
 [Learning Markdown](#Learning-Markdown)
 
- [Learn Bullet Points](#Learn-Bullet-Points)
+[Learn Bullet Points](#Learn-Bullet-Points)
+
+[How to upload image in Markdown](#How-to-upload-image-in-Markdown)
 
 
 
@@ -25,7 +27,7 @@ Unordered List
 * Images
 
 
-How to upload image in Markdown
+## How to upload image in Markdown
 
 ![Einstein face sketch ](https://github.com/sixpl/Markdown-Practice-85/blob/main/14%20Mar.jpeg)
 
