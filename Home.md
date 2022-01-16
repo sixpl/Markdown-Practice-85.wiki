@@ -27,6 +27,16 @@ How to upload image in Markdown
 
 ![Laptop Keyboard](https://alrigh.com/wp-content/uploads/2020/08/Shift-8-For-Asterisk-1024x346.webp)
 
+## Hyperlinks
+
+[Technical Writing Course](https://ect.co.in/technical-writing-course/)
+
+[Content Writing Course](https://ect.co.in/content-writing-courses/)
+
+
+
+
+
 
 
 
